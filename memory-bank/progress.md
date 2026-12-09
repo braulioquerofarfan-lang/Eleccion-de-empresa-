@@ -1,11 +1,11 @@
 # Progress — Nexova Solutions
 
-> Última actualización: 2026-12-09 · Rama: feature/agents-infra
+> Última actualización: 2026-12-09 · Rama: feature/agent-memory-bank
 
 ## Estado actual
 
 - El monorepo contiene solo el andamiaje de la plantilla; no hay apps en uis/ ni services/ (ver techContext.md).
-- Hito en curso: "Monorepo AI Setup" (infraestructura de agentes), pedido por el tech lead.
+- Hito completado: "Monorepo AI Setup" (infraestructura de agentes), pedido por el tech lead. El PR #1, desde `feature/agents-infra`, se mergeó a `main`; todos sus entregables están en `main`.
 
 ## Hito "Monorepo AI Setup"
 
@@ -18,12 +18,12 @@
 | Regla de desarrollo con alcance                                       | ✅                               | .agents/rules/monorepo-structure.md        |
 | Regla de sincronización del banco de memoria                          | ✅                               | .agents/rules/memory-bank-sync.md          |
 | Skill de desarrollo con criterios de aceptación                       | ✅                               | .agents/skills/update-memory-bank/SKILL.md |
-| Pull request y merge a main                                           | ⏳                               | —                                          |
+| Pull request #1 y merge a main                                        | ✅                               | —                                          |
 
 ## Próximos pasos previstos
 
-1. Completar cualquier entregable pendiente del hito y abrir el PR.
-2. Después del merge, siguiente línea de producto según la prioridad del equipo (company-choice.md): Operaciones de Selección: modelar candidatos y vacantes con interfaces, buscar y filtrar por habilidades, experiencia y disponibilidad, y un agente que entregue los 5 mejores candidatos por vacante. Es una prioridad del equipo, no un plan aprobado.
+1. Abrir la PR final de `feature/agent-memory-bank` hacia `main`.
+2. Después de la PR final, siguiente línea de producto según la prioridad del equipo (company-choice.md): Operaciones de Selección: modelar candidatos y vacantes con interfaces, buscar y filtrar por habilidades, experiencia y disponibilidad, y un agente que entregue los 5 mejores candidatos por vacante. Es una prioridad del equipo, no un plan aprobado.
 
 ## Pendientes y riesgos
 - Responsable de Ventas sin confirmar (Megan Clarke vs. Marcos Ibáñez; ver projectbrief.md).
