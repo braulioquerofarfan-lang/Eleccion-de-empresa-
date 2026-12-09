@@ -1,6 +1,6 @@
 # Progress — Nexova Solutions
 
-> Última actualización: 2026-12-08 · Rama: feature/agents-infra
+> Última actualización: 2026-12-09 · Rama: feature/agents-infra
 
 ## Estado actual
 
