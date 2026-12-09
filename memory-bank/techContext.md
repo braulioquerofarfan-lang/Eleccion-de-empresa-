@@ -46,6 +46,7 @@ Desde BRIEFING.md, «Tecnología e Infraestructura»: HubSpot (CRM), Zendesk leg
 | 2 | El contexto para agentes vive en memory-bank/, AGENTS.md y .agents/. | Requisito del tech lead: el agente lee el contexto antes de tocar nada. | 2026-12-06 |
 | 3 | Las convenciones de commits, ramas y PR se definen en AGENTS.md. | La plantilla no define ninguna (NO ENCONTRADO en README). | 2026-12-06 |
 | 4 | El código de producto va en la carpeta cuyo README corresponda (uis/, services/, agents/, skills/, packages/, workflows/, mcps/, data/…); nunca en árboles paralelos. | Evitar árboles paralelos. | 2026-12-06 |
+| 5 | El paso 4 («Banco de memoria») del flujo de AGENTS.md se ejecuta siempre con la skill update-memory-bank. | Las skills de memory-bank revisadas en skills.sh no encajan con la estructura local; la más completa instala hooks y scripts globales. | 2026-12-08 |
 
 ## Restricciones técnicas
 - Python 3.12 / Node 22, según `.devcontainer/devcontainer.json:5-12`.
